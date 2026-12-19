@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>МАНАС: Легенда | Интерактивный сайт по манасоведению</title>
+<meta name="description" content="Интерактивный сайт про героический эпос «Манас»: герои, трилогия, путь героя и викторина.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="logo" href="#top">МАНАС</a>
+  <nav>
+    <a href="#lore">Лор</a>
+    <a href="#trilogy">Трилогия</a>
+    <a href="#heroes">Герои</a>
+    <a href="#quest">Путь героя</a>
+    <a href="#bards">Манасчы</a>
+    <a href="#legacy">Наследие</a>
+    <a href="#quiz">Испытание</a>
+  </nav>
+  <div class="xp" title="Прогресс прохождения">
+    <span class="xp-label">LVL <b id="lvl">1</b></span>
+    <div class="xp-bar"><div id="xpFill"></div></div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Кыргызский героический эпос</p>
+    <h1>МАНАС</h1>
+    <p class="tagline">Примерно в 20 раз длиннее «Илиады» и «Одиссеи», вместе взятых. Начинай игру.</p>
+    <a class="btn" href="#lore">▶ Начать игру</a>
+  </div>
+  <div class="ornament"></div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stat"><span class="num" data-count="500000">0</span><span class="cap">строк в крупнейших записях эпоса</span></div>
+  <div class="stat"><span class="num" data-count="3">0</span><span class="cap">части трилогии</span></div>
+  <div class="stat"><span class="num" data-count="40">0</span><span class="cap">витязей Манаса (кырк чоро)</span></div>
+  <div class="stat"><span class="num" data-count="2013">0</span><span class="cap">год включения в список ЮНЕСКО</span></div>
+</section>
+
+<!-- LORE -->
+<section id="lore" class="section reveal">
+  <h2>Лор: что такое «Манас»</h2>
+  <div class="two-col">
+    <p>«Манас» — героический эпос кыргызского народа. Он рассказывает о великом богатыре Манасе, который объединил кыргызские роды и повёл их на защиту родной земли. Эпос веками передавался устно: сказители исполняли его наизусть, без книг.</p>
+    <p>Главная идея эпоса — единство. Манас силён не только мечом, но и тем, что собирает вокруг себя людей. Поэтому для кыргызов «Манас» — это и приключенческая легенда, и свод ценностей: честь, храбрость, верность слову, забота о народе.</p>
+  </div>
+  <div class="note">Игровая механика: прокручивай страницу, и твой уровень будет расти. Дойди до 7 уровня.</div>
+</section>
+
+<!-- TRILOGY -->
+<section id="trilogy" class="section reveal">
+  <h2>Трилогия: три поколения</h2>
+  <p class="lead">Эпос делится на три части, и каждая посвящена герою из новой ветви рода.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="0" role="tab">Часть I · Манас</button>
+    <button class="tab" data-tab="1" role="tab">Часть II · Семетей</button>
+    <button class="tab" data-tab="2" role="tab">Часть III · Сейтек</button>
+  </div>
+  <div class="tab-body" id="tabBody"></div>
+</section>
+
+<!-- HEROES -->
+<section id="heroes" class="section reveal">
+  <h2>Выбери героя</h2>
+  <p class="lead">Нажми на карточку, чтобы открыть досье.</p>
+  <div class="cards" id="cards"></div>
+  <p class="disclaimer">* Характеристики героев условные: это игровая интерпретация, а не цифры из эпоса.</p>
+</section>
+
+<!-- QUEST -->
+<section id="quest" class="section reveal">
+  <h2>Путь героя</h2>
+  <p class="lead">Главные этапы жизни Манаса, как квестовая линия.</p>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<!-- BARDS -->
+<section id="bards" class="section reveal">
+  <h2>Хранители легенды: манасчы</h2>
+  <div class="two-col">
+    <p>Сказителей «Манаса» называют <b>манасчы</b>. Они исполняют эпос речитативом по памяти, часами и даже днями. Считается, что дар приходит к ним во сне, когда им является Манас или его соратники.</p>
+    <div class="bard-list">
+      <div class="bard"><b>Саякбай Каралаев</b><span>1894–1971 · его вариант — самый полный, свыше 500 тысяч строк</span></div>
+      <div class="bard"><b>Сагымбай Орозбаков</b><span>1867–1930 · знаменитый сказитель, чей вариант записан полностью</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEGACY -->
+<section id="legacy" class="section reveal">
+  <h2>Наследие в нашем мире</h2>
+  <div class="grid3">
+    <div class="loot"><h3>🌍 ЮНЕСКО</h3><p>В 2013 году эпос «Манас» внесён в Репрезентативный список нематериального культурного наследия человечества.</p></div>
+    <div class="loot"><h3>🏙 Бишкек</h3><p>На площади Ала-Тоо стоит памятник Манасу, а главный воздушный порт страны назван «Манас».</p></div>
+    <div class="loot"><h3>🏔 Талас</h3><p>В Таласской долине находится мемориальный комплекс «Манас Ордо» и мавзолей, связанный с именем героя.</p></div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="section reveal">
+  <h2>Финальное испытание</h2>
+  <p class="lead">Ответь на вопросы. У тебя три жизни. Каждая ошибка стоит одной.</p>
+  <div class="quiz" id="quiz-box">
+    <div class="quiz-top">
+      <div class="hearts" id="hearts"></div>
+      <div class="qcount" id="qcount"></div>
+    </div>
+    <h3 id="qtext"></h3>
+    <div class="answers" id="answers"></div>
+    <p class="feedback" id="feedback"></p>
+    <button class="btn small" id="nextBtn" hidden>Дальше ▶</button>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="ornament"></div>
+  <p>Проект по дисциплине «Манасоведение». Автор: <span id="author">Иман</span></p>
+  <p class="small">Сайт сделан на HTML, CSS и JavaScript.</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box">
+    <button class="close" id="closeModal" aria-label="Закрыть">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
